@@ -37,6 +37,7 @@ Use official React docs as the default source of truth before making React code 
 
 ## Page Selection
 
+- Researching API behavior for a contribution to react.dev: use the React docs team's [`react-expert` research skill](https://github.com/reactjs/react.dev/blob/main/.claude/skills/react-expert/SKILL.md). For an application pinned to an older React release, check source and tests at that release.
 - New or redesigned UI: read `Thinking in React`, `Passing Props to a Component`, `Rendering Lists`, and `Conditional Rendering` as needed.
 - State modeling: read `Choosing the State Structure`, `Sharing State Between Components`, and `Preserving and Resetting State`.
 - Effects or dependencies: read `You Might Not Need an Effect`, `Synchronizing with Effects`, and `Removing Effect Dependencies`. Read `Separating Events from Effects` before using `useEffectEvent`, and confirm the installed React version provides it.

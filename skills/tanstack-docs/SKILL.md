@@ -26,6 +26,7 @@ Treat these as triggers:
 
 ## Intent and CLI behavior
 
+- For TanStack AI package selection or setup, use the official [`tanstack-ai` discovery skill](https://github.com/TanStack/ai/tree/main/skills/tanstack-ai). For migration from another SDK or a TanStack AI 0.x upgrade, use [`tanstack-ai-migration`](https://github.com/TanStack/ai/tree/main/skills/tanstack-ai-migration). Follow their [handoff to version-matched package skills](https://tanstack.com/ai/latest/docs/getting-started/agent-skills) for API work.
 - Intent scans static skill files without importing package code. Respect `package.json#intent.skills` and `intent.exclude`; do not widen the allowlist without the user's approval.
 - Prefer package-local skills because they version with the installed library.
 - Use `bunx @tanstack/intent@latest list --json` for discovery and `bunx @tanstack/intent@latest load <package>#<skill>` for the selected skill.

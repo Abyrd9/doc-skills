@@ -31,8 +31,8 @@ npx skills add Abyrd9/doc-skills --skill react-docs
 - **`lexical-docs`** — Covers Lexical editors, React bindings, commands, nodes, transforms, selection, and serialization.
 - **`lucia-docs`** — Uses Lucia's current session guide and Auth Book, with official archives for old Lucia versions.
 - **`react-docs`** — Looks up current React guidance for components, Hooks, state, Effects, Suspense, Server Components, and the React Compiler.
-- **`rune-docs`** — Uses revision-matched docs and examples for Anomaly's pre-release Rune UI framework.
-- **`tanstack-docs`** — Looks up current documentation across the TanStack ecosystem and its command-line tools.
+- **`rune-docs`** — Uses revision-matched docs and examples for Anomaly's Rune UI framework, including how to pin and update dependencies.
+- **`tanstack-docs`** — Finds current docs and routes TanStack AI and CLI tasks to first-party skills.
 
 ## First-party replacements
 
