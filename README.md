@@ -19,7 +19,7 @@ npx skills add Abyrd9/doc-skills --skill react-docs
 ## Runtime and Platform Skills
 
 - **`bun-docs`** — Looks up current Bun runtime, package manager, test runner, and API documentation.
-- **`capacitor-docs`** — Covers Capacitor configuration, native projects, plugins, migrations, debugging, and releases.
+- **`capacitor-docs`** — Routes app and plugin work to the matching Capacitor major, including the v8 archive and v9 upgrade guides.
 - **`electron-docs`** — Covers Electron architecture, secure IPC, packaging, signing, updates, and distribution.
 - **`react-native-docs`** — Uses version-matched React Native documentation for core APIs, styles, accessibility, testing, and upgrades.
 - **`rust-docs`** — Routes language, standard library, Cargo, compiler, unsafe-code, and crate questions to version-matched official Rust docs.

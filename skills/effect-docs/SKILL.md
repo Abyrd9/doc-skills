@@ -28,6 +28,8 @@ After the matching task workflow, use the installed package and the docs workflo
 
 Do not apply current examples blindly to an older installed version. Do not introduce an unstable surface unless the project already uses it or the user explicitly asks for it.
 
+For v4 minor upgrades, read the target release notes before using current v4 examples. The [4.2 release notes](https://github.com/Effect-TS/effect/releases/tag/effect%404.2.0) cover changes to cookie lookup by name, domain, and path, the new `exitStatus` needed by custom child-process handles, and router isolation.
+
 Completion criterion: the documentation search is scoped to the installed versions, runtime, imports, and Effect surface involved in the task.
 
 ## 2. Route through official docs

@@ -1,12 +1,11 @@
 # Capacitor Docs Route Map
 
-Use this map after the version gate in `SKILL.md`. Select the major from the live docs switcher: the current stable major uses `/docs`, older majors use `/docs/vN`, and the unreleased major uses `/docs/next`. Do not assume `/docs/vN` exists for the stable major.
+Use this map after the version gate in `SKILL.md`. Confirm the major in the live docs switcher before appending these paths to the chosen docs root.
 
 ## Version and Discovery
 
-- Current stable docs root: `https://capacitorjs.com/docs`
-- Unreleased docs root: `https://capacitorjs.com/docs/next`
-- Versioned docs: `https://capacitorjs.com/docs/v7`, `https://capacitorjs.com/docs/v6`, and older majors exposed by the docs version switcher.
+- Current stable docs (v9): `https://capacitorjs.com/docs`
+- Versioned docs: `https://capacitorjs.com/docs/v8`, `https://capacitorjs.com/docs/v7`, `https://capacitorjs.com/docs/v6`, and older majors in the switcher.
 - Package source of truth: installed `@capacitor/core` major in `package.json` or lockfile.
 - If a versioned page warns that it is no longer actively maintained, use it only for a project pinned to that major.
 
@@ -78,8 +77,8 @@ For official plugins, match plugin install tags to the Capacitor core major. The
 - Cordova/PhoneGap overview: `/cordova`
 - Cordova migration strategy: `/cordova/migration-strategy`
 - Cordova to Capacitor migration: `/cordova/migrating-from-cordova-to-capacitor`
-- Major upgrade guide: `/updating/<major>-0`, for example `/updating/8-0`
+- Major upgrade guide: `/updating/<major>-0`, for example `/updating/9-0`
 - Capacitor 8.4 to 8.5 UIScene migration: `/updating/8-5`
-- Official plugin upgrade guide: `/updating/plugins/<major>-0`, for example `/updating/plugins/8-0`
+- Official plugin upgrade guide: `/updating/plugins/<major>-0`, for example `/updating/plugins/9-0`
 
-When upgrading, read both the core major upgrade guide and the plugin upgrade guide, then verify `@capacitor/core`, `@capacitor/ios`, `@capacitor/android`, and official plugins are on compatible majors.
+Read upgrade guides under the target major's docs root. For 8 → 9, check the SwiftUI entry point and Android build changes. If starting from 8.4 or earlier, also read the 8.5 UIScene guide. Check that `@capacitor/core`, `@capacitor/ios`, `@capacitor/android`, and official plugins use compatible majors.
